@@ -5,9 +5,6 @@ Software engineer since 2022. I build backend systems and AI products, mainly in
 - [Rezly](https://luitvalley.in/products/rezly/) (formerly Luit AI Chat): a WhatsApp AI chatbot for businesses, from Luit Valley Technologies
 - [Open LIMS](https://openlims.in): a laboratory management system, from Luit Valley Technologies
 - [Invoicer](https://luitvalley.in/products/invoicer/): a free offline GST invoicing app for Windows, from Luit Valley Technologies
-- [RIFT](https://github.com/JRudransh/RIFT): a backend template framework for structured FastAPI apps
-- [LocalTranscript](https://github.com/JRudransh/LocalTranscript): a private, local-first meeting recorder with transcripts and summaries
-- [Clipboard_History](https://github.com/JRudransh/Clipboard_History): saves your computer's clipboard history
 
 **Open source:** contributed documentation to [OpenFGA](https://github.com/openfga).
 
