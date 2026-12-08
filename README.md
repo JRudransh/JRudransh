@@ -1,26 +1,17 @@
-# Building Scalable AI Systems for the Future
+## Hi, I'm Rudransh
+Software engineer since 2022. I build backend systems and AI products, mainly in Python and JavaScript, with a strong interest in security.
 
-> “Turning complex data into fast, reliable decisions — at enterprise speed.”
+**Projects**
+- [Rezly](https://luitvalley.in/products/rezly/) (formerly Luit AI Chat): a WhatsApp AI chatbot for businesses, from Luit Valley Technologies
+- [Open LIMS](https://openlims.in): a laboratory management system, from Luit Valley Technologies
+- [Invoicer](https://luitvalley.in/products/invoicer/): a free offline GST invoicing app for Windows, from Luit Valley Technologies
+- [RIFT](https://github.com/JRudransh/RIFT): a backend template framework for structured FastAPI apps
+- [LocalTranscript](https://github.com/JRudransh/LocalTranscript): a private, local-first meeting recorder with transcripts and summaries
+- [Clipboard_History](https://github.com/JRudransh/Clipboard_History): saves your computer's clipboard history
 
-**Designing backend infrastructure that scales.**
-From 100M+ daily events to <100ms latency — **built to grow, not break.**
+**Open source:** contributed documentation to [OpenFGA](https://github.com/openfga).
 
-**My Focus**
-- Turning hard problems into **simple, secure solutions**
-- Shipping systems that **evolve without downtime**
-- Designing for **tomorrow’s needs — today**
-
-**Open-Source Contributor**
-- [OpenFGA](https://github.com/openfga) — Fine-grained auth at scale
-- [2 Medium Articles](https://medium.com/@jrudransh) — Clean Code & Security
-
-**Currently Exploring**
-- AI that makes work **smarter, not harder**
-- The **invisible backend** behind great products
-- Creating spaces where **big ideas become reality**
-
-
-#AI #Backend #OpenSource #FutureOfTech
+**Outside code:** I love bikes and I'm a former kung fu athlete.
 
 ![Visitors](https://api.visitorbadge.io/api/visitors?path=https://github.com/JRudransh&countColor=#ba68c8&style=flat)
 
@@ -146,15 +137,6 @@ From 100M+ daily events to <100ms latency — **built to grow, not break.**
     </td>
   </tr>
 </table>
-
-### 🚀 Proven Impact
-| Achievement | Impact |
-|------------|--------|
-| **Scaled backend systems** | 100M+ daily events • <100ms latency |
-| **Reduced deployment risk** | 70% fewer incidents via automation |
-| **Improved auth throughput** | 2x faster with OpenFGA integration |
-| **Cut bugs via code reviews** | 40% reduction using structured practices |
-| **Built AI pipelines** | From prototype to production in <7 days |
 
 ## 📝 Publications
 - ["Coding Excellence: A Comprehensive Guide to Writing Readable, Efficient, and Secure Code"](https://medium.com/@jrudransh) – Guide on clean, secure code practices.
